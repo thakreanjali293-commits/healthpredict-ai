@@ -1,0 +1,49 @@
+🚀 AI CANCER CARE SYSTEM - QUICK DEPLOYMENT GUIDE
+
+🎯 FASTEST METHOD: REPLIT (5 MINUTES)
+
+1️⃣ Go to https://replit.com
+2️⃣ Sign up (Free)
+3️⃣ Create New Repl → Python Flask
+4️⃣ Name: ai-cancer-care-system
+5️⃣ Delete default files
+6️⃣ Upload your files:
+   - app.py
+   - database.py
+   - train_model.py
+   - requirements.txt
+   - templates/ folder
+   - static/ folder
+7️⃣ In Shell, run:
+   pip install -r requirements.txt
+   python database.py
+   python train_model.py
+   python app.py
+
+🎉 YOUR LIVE LINK:
+https://ai-cancer-care-system-[your-username].repl.co
+
+🌐 ALTERNATIVE: VERCEL
+1️⃣ Push to GitHub
+2️⃣ Go to vercel.com
+3️⃣ Import repository
+4️⃣ Deploy
+
+🎉 YOUR LIVE LINK:
+https://your-app-name.vercel.app
+
+✅ TEST YOUR DEPLOYED APP:
+- Home page loads
+- Patient registration works
+- Dashboard shows charts
+- PDF upload functions
+- Treatment guidance displays
+
+📱 SHARE YOUR OFFICIAL LINK:
+- Google search accessible
+- Mobile friendly
+- HTTPS included
+- Full functionality
+
+🚀 START DEPLOYMENT NOW!
+Go to replit.com → Get your live link in 5 minutes!
